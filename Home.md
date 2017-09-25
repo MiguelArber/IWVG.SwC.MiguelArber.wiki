@@ -21,14 +21,14 @@ El proyecto se compone de **cuatro** clases principales
 ### **Cambios a realizar**
 Se realizarán un total de 6 cambios en el proyecto dado, uno por cada una de las clases **DecimalCollection**, **Point** y **User**; y tres cambios en la clase **Fraction**. Los cambios a realizar son:
 
-|Tarea a realizar|Clase|Tiempo estimado|Desarrollador|
-|----------------|-----|---------------|-------------|
-|[Añadir una tercera dimensión a los puntos](https://github.com/MiguelArber/IWVG.SwC.MiguelArber/issues/1)|Point|1 día|[Diana Armijo](https://github.com/dianagtf)|
-|[Añadir domicilio del usuario](https://github.com/MiguelArber/IWVG.SwC.MiguelArber/issues/2)|User|1 día|[Guillermo Sanz](https://github.com/GuillermoSanz)|
-|[Obtener el menor número de la colección](https://github.com/MiguelArber/IWVG.SwC.MiguelArber/issues/3)|DecimalCollection|1 día|[Jaime Hernández](https://github.com/zuldare)|
-|[Añadir un método que compruebe si la fracción es mayor](https://github.com/MiguelArber/IWVG.SwC.MiguelArber/issues/4)|Fraction|2 días|[Diana Armijo](https://github.com/dianagtf)|
-|[Añadir un método que compruebe si la fracción es menor](https://github.com/MiguelArber/IWVG.SwC.MiguelArber/issues/5)|Fraction|2 días|[Jaime Hernández](https://github.com/zuldare)|
-|[Añadir un método que compruebe si dos fracciones son iguales](https://github.com/MiguelArber/IWVG.SwC.MiguelArber/issues/6)|Fraction|2 días|[Guillermo Sanz](https://github.com/GuillermoSanz)|
+|Tarea a realizar|Clase|Tiempo estimado|Desarrollador|Estado|
+|----------------|-----|---------------|-------------|------|
+|[Añadir una tercera dimensión a los puntos](https://github.com/MiguelArber/IWVG.SwC.MiguelArber/issues/1)|Point|1 día|[Diana Armijo](https://github.com/dianagtf)|<ul><li>[ ] </li></ul>
+|[Añadir domicilio del usuario](https://github.com/MiguelArber/IWVG.SwC.MiguelArber/issues/2)|User|1 día|[Guillermo Sanz](https://github.com/GuillermoSanz)|<ul><li>[ ] </li></ul>
+|[Obtener el menor número de la colección](https://github.com/MiguelArber/IWVG.SwC.MiguelArber/issues/3)|DecimalCollection|1 día|[Jaime Hernández](https://github.com/zuldare)|<ul><li>[ ] </li></ul>
+|[Añadir un método que compruebe si la fracción es mayor](https://github.com/MiguelArber/IWVG.SwC.MiguelArber/issues/4)|Fraction|2 días|[Diana Armijo](https://github.com/dianagtf)|<ul><li>[ ] </li></ul>
+|[Añadir un método que compruebe si la fracción es menor](https://github.com/MiguelArber/IWVG.SwC.MiguelArber/issues/5)|Fraction|2 días|[Jaime Hernández](https://github.com/zuldare)|<ul><li>[ ] </li></ul>
+|[Añadir un método que compruebe si dos fracciones son iguales](https://github.com/MiguelArber/IWVG.SwC.MiguelArber/issues/6)|Fraction|2 días|[Guillermo Sanz](https://github.com/GuillermoSanz)|<ul><li>[ ] </li></ul>
 
 ### **Indicaciones**
 * Cada una de las modificaciones debe ser realizada en una rama separada que será creada a partir de la rama ***develop***.
