@@ -36,7 +36,7 @@ Se realizarán un total de 6 cambios en el proyecto dado, uno por cada una de la
 * Antes de crear una nueva rama asegurarse de que se tienen todos los **últimos cambios** de ***develop***, para ello realizar un *fetch* antes de crear la nueva rama.
 * Cada una de las modifciaciones deberá **implementar también las** ***pruebas unitarias*** necesarias para comprobar el correcto funcionamiento del código.
 * No se permite fusionar ninguna rama con ***develop*** sin antes haber comprobado que el código ha sido implementado **correctamente** y ha **pasado todas las pruebas**.
-* En caso de detectarse algún **error en la implementación** se creará un **nuevo ticket** para resolverla. La resolución será asignada al programador responsable.
+* En caso de detectarse algún **error en la implementación** se **re-abrirá** la issue correspondiente o se creará un **nuevo ticket** para resolverla. La resolución será asignada al programador responsable.
 * Se debe hacer un **push** a remoto de la rama ***issue#0x*** para poder realizar un mejor seguimiento de los cambios en el código.
 
 
