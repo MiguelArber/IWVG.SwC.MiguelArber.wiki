@@ -24,7 +24,7 @@ Se realizarán un total de 6 cambios en el proyecto dado, uno por cada una de la
 |Tarea a realizar|Clase|Tiempo estimado|Desarrollador|Estado|
 |----------------|-----|---------------|-------------|------|
 |[Añadir una tercera dimensión a los puntos](https://github.com/MiguelArber/IWVG.SwC.MiguelArber/issues/1)|Point|1 día|[Diana Armijo](https://github.com/dianagtf)|<ul><li>[x] </li></ul>
-|[Añadir domicilio del usuario](https://github.com/MiguelArber/IWVG.SwC.MiguelArber/issues/2)|User|1 día|[Guillermo Sanz](https://github.com/GuillermoSanz)|<ul><li>[ ] </li></ul>
+|[Añadir domicilio del usuario](https://github.com/MiguelArber/IWVG.SwC.MiguelArber/issues/2)|User|1 día|[Guillermo Sanz](https://github.com/GuillermoSanz)|<ul><li>[x] </li></ul>
 |[Obtener el menor número de la colección](https://github.com/MiguelArber/IWVG.SwC.MiguelArber/issues/3)|DecimalCollection|1 día|[Jaime Hernández](https://github.com/zuldare)|<ul><li>[x] </li></ul>
 |[Añadir un método que compruebe si la fracción es mayor](https://github.com/MiguelArber/IWVG.SwC.MiguelArber/issues/4)|Fraction|2 días|[Diana Armijo](https://github.com/dianagtf)|<ul><li>[x] </li></ul>
 |[Añadir un método que compruebe si la fracción es menor](https://github.com/MiguelArber/IWVG.SwC.MiguelArber/issues/5)|Fraction|2 días|[Jaime Hernández](https://github.com/zuldare)|<ul><li>[x] </li></ul>
